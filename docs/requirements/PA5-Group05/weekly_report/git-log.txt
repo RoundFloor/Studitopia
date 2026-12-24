@@ -1,0 +1,1735 @@
+Frontend: 
+
+commit f1940d0d1b303e1451f9924e90ae798522e483ce
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Thu Dec 24 16:14:20 2026 +0700
+
+    add: Render other files in preview post
+
+commit 51c6779e8d3139321f69e1dc58dd76ac41256abd
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Mon Dec 21 22:04:22 2026 +0700
+
+    add: fix library-page
+
+commit 773d87db5e0e4a790de6395a031384c19c9a63e0
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Mon Dec 21 12:23:48 2026 +0700
+
+    refactor: move FriendPage to outside, test* to __test__
+
+commit 9a9516071f9561c7b211aa7e33ef82def8026bc4
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Mon Dec 21 11:09:59 2026 +0700
+
+    fix: error buttom import
+
+commit b048b71c04191a9f77ca1a2ad13a970ef07dbbe8
+Merge: edfbdd6 cda0baa
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Mon Dec 21 10:59:32 2026 +0700
+
+    Merge origin/dev
+
+commit edfbdd613d45f8b6df342adafd14f741b0c1981e
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Mon Dec 21 00:49:34 2026 +0700
+
+    fix: fix comments post
+
+commit bfd791a9835e205cc9b4cf526ab83a9574b4c414
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Mon Dec 21 00:34:55 2026 +0700
+
+    refactor: cleaning comment api and code responsibility distribution
+
+commit cda0baabe2c1b882130303326f47485c2e793e19
+Merge: 5668dd5 25b9ae9
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Sun Dec 20 21:58:46 2026 +0700
+
+    add: merge setting feature
+
+commit 5668dd5e94707c151d6f2ed1672b1f8585724bb1
+Merge: b9f7c63 5c55faf
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Sun Dec 20 19:44:48 2026 +0700
+
+    add: merge library feature
+
+commit b9f7c63edbde09307733be790bf5c0658f8a8830
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Sun Dec 20 18:41:04 2026 +0700
+
+    fix: delay time when initialize friend and lobby page
+
+commit 9a6005d04b1dff718eb69e0226311f3789e4ae76
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Sun Dec 20 18:25:37 2026 +0700
+
+    refactor: friend entities, features, pages
+
+commit 1958794bbbb09c4dcbd80dd061a908ebfd93d8d5
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Sat Dec 19 22:20:24 2026 +0700
+
+    add: merge friend and meeting branch
+
+commit 1c54a2a880b318b9f9aaead57a526af72d27b792
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sun Dec 20 16:59:41 2026 +0700
+
+    feat: retrieve my post
+
+commit 363466fa3944ce67195840e426456e6d2f75ff1a
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sun Dec 20 15:35:19 2026 +0700
+
+    feat: notice log in login and register page, update google sign in for register page
+
+commit 122d2a5aab3424abe669663a59b7a1741c0aaf0c
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sun Dec 20 13:30:42 2026 +0700
+
+    feat: update suggestion of post
+
+commit 3120564204ccf2f895d42dbd00b54253bfb73437
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sat Dec 19 23:01:56 2026 +0700
+
+    feat: raw operation page and entry
+
+commit f0a121ce54963bd989928186ae5b01e4371dcdac
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sat Dec 19 20:10:05 2026 +0700
+
+    feat: match trending & hot area
+
+commit 4370aeeca66bbcabb2df4d2942fca7fb46a6f071
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sat Dec 19 11:21:47 2026 +0700
+
+    update: comment card ui
+
+commit b818df6cf688964042dfec3029a22a3bd2d15b73
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Fri Dec 18 23:03:56 2026 +0700
+
+    feat: some forum feature and sign in by google
+
+commit 1e6fd2f5944d388a07244248df0f5c74946aec4c
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Thu Dec 17 18:57:59 2026 +0700
+
+    feature: semi-complete create-post and some adjust on other page
+
+commit 25b9ae95e3df6b239a22fc48a0afb40cbc139a53
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 19:54:25 2026 +0700
+
+    feat(settings): add lightweight offline-to-online sync and update proposal
+
+commit b5724fc5de3cb0fc971b6b336ac1ec5c1ec4ec39
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 19:36:18 2026 +0700
+
+    fix(settings): use toggled prop on ToggleSwitch
+
+commit 0b9032de7e1586fb9a170b5e41356db89423d799
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 19:35:38 2026 +0700
+
+    feat(settings): connect SettingsPage to backend /account/me/settings
+
+commit 5c55faf324b9a74dbe523f6e12001ada385bc869
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 19:02:31 2026 +0700
+
+    docs(library): add backend search/filter proposal and refine tag filtering
+
+commit 55f7f2491aad0d31ea0f458d67a0038bfc57890a
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 18:56:15 2026 +0700
+
+    feat(library): improve responsive layout, collapsible filters, and tag management
+
+commit 70b02a6d765d3ebd12c9c9d71154c0577eb01667
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 18:15:59 2026 +0700
+
+    refactor(library): reuse shared/ui Input and Button in LibraryPage
+
+commit 25a0834bfd7c291383d2f6bd582ed54a1bf01592
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 18:04:11 2026 +0700
+
+    docs: add Settings backend integration proposal
+
+commit 663cc3ffc68a6ab0d5740e28d9119434eb1a7b5f
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 17:59:00 2026 +0700
+
+    feat: add interactive audio alert test and privacy-aware profile preview
+
+commit f32005995cebda6b21bb927361113908b16af7e9
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 17:42:45 2026 +0700
+
+    fix: enable vertical scrolling in SettingsPage content pane
+
+commit f48333bde5de86f479382a04997cfd7bc4597d64
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 17:28:13 2026 +0700
+
+    refactor: organize SettingsPage into 5 Figma-aligned tabs
+
+commit 01bce06e68c8375fdc731b69d02b948152bdec8c
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 17:27:49 2026 +0700
+
+    style: align SettingsPage layout and tokens with Figma
+
+commit a8eff8689d8f13ac6a605cc26260b92888efcf15
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 15:59:38 2026 +0700
+
+    feat: implement SettingsPage and section forms
+
+commit 25e42c4e40c4623c999d9d90a197d74e46fa7f1c
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 15:59:29 2026 +0700
+
+    feat: register settings route in ForumPage
+
+commit 63599fc9405a812d1342b0547d5d5737c52fa916
+Merge: c134de2 760aa98
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:03:43 2026 +0700
+
+    Merge pull request #19 from RoundFloor/014-meeting-scheduled-rooms
+    
+    Meeting rooms slice 11: Scheduled rooms (frontend)
+
+commit c134de2132c32be4eb391f163076f57c148ddf2e
+Merge: 6aac0a0 dac2967
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:02:50 2026 +0700
+
+    Merge pull request #18 from RoundFloor/013-meeting-waves-calls
+    
+    Meeting rooms slice 10: Waves, 1-on-1 chat and calls (frontend)
+
+commit 6aac0a0404ea043c365884f5ae8a9ec3d048dfa4
+Merge: 27c1b98 6e8291e
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:01:49 2026 +0700
+
+    Merge pull request #17 from RoundFloor/012-meeting-hall-tables
+    
+    Meeting rooms slice 9: Hall table map (frontend)
+
+commit 27c1b9849821fdbbb6e0166217ae72dde8548570
+Merge: 97a3063 8edf8f4
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:01:01 2026 +0700
+
+    Merge pull request #16 from RoundFloor/011-meeting-chat-hand-raise
+    
+    Meeting rooms slice 8: Chat and hand raise (frontend)
+
+commit 97a3063823dd8c379489023c35ff46193ec32ba3
+Merge: 583256f 13e56ef
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:59:43 2026 +0700
+
+    Merge pull request #15 from RoundFloor/010-meeting-voice-video
+    
+    Meeting rooms slice 7: Voice, camera and screen share (frontend)
+
+commit 583256fed9af94931602eb983bc1cba2d5d3d7ec
+Merge: 08185b8 ee8a8bb
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:59:08 2026 +0700
+
+    Merge pull request #14 from RoundFloor/009-meeting-whiteboard
+    
+    Meeting rooms slice 6: Whiteboard and export (frontend)
+
+commit 08185b84f25436a1c79e985d34980aafbe6e5dcb
+Merge: 37a9b51 d68f47b
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:58:21 2026 +0700
+
+    Merge pull request #13 from RoundFloor/008-meeting-shared-notes
+    
+    Meeting rooms slice 5: Shared notes (frontend)
+
+commit 760aa98d8b129affa0e660e64d6964851bbb9fa4
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 21:50:08 2026 +0700
+
+    fix: singular learner in the cancel confirmation; live check done
+
+commit b2d8d32cbbec55243521c8a5f310989875892ec5
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 21:32:53 2026 +0700
+
+    add: meeting scheduled rooms (G1 schedule step, G2 scheduled room page, G3 lobby notices)
+
+commit dac29677ea619953024a7578219908c4822a61a7
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 21:01:45 2026 +0700
+
+    add: meeting waves, 1-on-1 chat and voice calls (slice 10, Figma D1-D5)
+    
+    - RoomContacts store on the room socket: waves, direct chat, calls
+    - Wave card on tiles with 60 s cooldown, wave toasts, 1-on-1 chat panel
+    - Call dialogs and in-call panel; media moves to the call's LiveKit room
+    - RoomMedia switchDevice and setVolume; hall hands matched by media id
+    - specs/013-meeting-waves-calls
+
+commit 6e8291e281eb42a888ab433c99a2920305316723
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 20:18:05 2026 +0700
+
+    add: meeting hall table map, seats and per-table chat and media (slice 9)
+
+commit 8edf8f42b206f2a7bfe3a59e34a4dee90402f154
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 00:39:25 2026 +0700
+
+    add: meeting chat panel, hand raise and device waiting state (slice 8)
+
+commit 13e56efa7ec423a80c1f6aada03a39b2b6a95cb3
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 22:45:27 2026 +0700
+
+    fix: speaking border and video tiles win over the tile style; record the slice 7 live check
+
+commit 4971fbf27dd3c21ce4ea44bc27e4a91563ea3f87
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 22:34:05 2026 +0700
+
+    add: meeting voice, camera and screen share (slice 7)
+    
+    - Pre-join camera card (Figma 03) with mic and camera toggles, device
+      choice, a mic level meter and Test audio, shown when the room has Voice
+    - In the room: LiveKit media through useRoomMedia, tiles with video,
+      speaking and muted marks, a shared screen on top, mic/camera/share
+      buttons in the room bar, the C4 connection banner and the C5 dialog
+    - media_id and the media pass in types and validators; code 49022
+
+commit ee8a8bbc422179cd30a2d22bb862d89040103a1e
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 21:56:25 2026 +0700
+
+    fix: board fits short windows and rejoins when the whiteboard is back on
+    
+    - Size the board to the space between the header and the sticky room bar,
+      so the zoom bar and minimap are no longer hidden behind the bar.
+    - Remount the board stage when the whiteboard tool changes, so an open
+      board leaves the "whiteboard is off" card once the owner turns it on.
+    - Record the two-account live check in T009.
+
+commit 8aeab5e23b4feb8bbe4dc42446b3fc1605c6b061
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 09:43:14 2026 +0700
+
+    add: shared whiteboard stage, board and notes export (slice 6)
+
+commit 4bb49e1761a53679ad210c831bd6788142225180
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 09:03:18 2026 +0700
+
+    add: meeting whiteboard specs (slice 6)
+
+commit d68f47bf461378f657b969bd75f0eff1baaec6cd
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 08:37:32 2026 +0700
+
+    fix: notes survive a server outage and keep cursors apart
+    
+    Found in the two-account live check:
+    - the room page swapped to an error card when a details refresh failed on the
+      network, unmounting the notes; it now keeps the loaded room unless the
+      answer is a real outcome such as closed
+    - Editing now kept people from before a server restart; a rejoin now starts
+      from the server's list
+    - two people could get the same cursor colour; a newcomer takes a free one
+
+commit ab1aed9e3276238316205306dd432b2c343baa8c
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 01:57:01 2026 +0700
+
+    add: meeting shared notes (slice 5)
+    
+    Notes stage in the room (Figma N1-N3, mobile MN1): TipTap editor bound to a
+    Yjs document, synced over the /meeting/notes Socket.IO gateway, kept on the
+    device in IndexedDB while offline. Toolbar, save chip, offline and back
+    online banners, remote cursors, Editing now panel. Notes button in the room
+    controls; local notes are cleared on leave, closed and removed.
+
+commit 37a9b513d3f738b69063e2dcaf162510585bdf78
+Merge: 1d91627 c4cb3a9
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sat Dec 5 00:49:35 2026 +0700
+
+    Merge pull request #12 from RoundFloor/fix/meeting-live-test
+    
+    Meeting: refresh room tiles on join/leave; Auto-Match on declined card
+
+commit c4cb3a9f04068ff83466cc23c9ae1d992973d981
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 00:46:36 2026 +0700
+
+    fix: refresh in-room tiles on head count change; Auto-Match on the declined card
+
+commit 1d91627ae940ce5e60d66ad7f084846bbf188aca
+Merge: 20b23e5 18b24be
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:57:35 2026 +0700
+
+    Merge pull request #11 from RoundFloor/007-meeting-auto-match
+    
+    Meeting rooms slice 4: Auto-Match (frontend)
+
+commit 20b23e5235e0f3c34f5ca6cf4b180bd625aa48bb
+Merge: a34eb66 7beba2c
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:56:46 2026 +0700
+
+    Merge pull request #10 from RoundFloor/006-meeting-owner-controls
+    
+    Meeting rooms slice 3: owner controls (frontend)
+
+commit a34eb665294708fa50f85919b76572bc343a09c4
+Merge: 3ad08d4 0f267e5
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:54:19 2026 +0700
+
+    Merge pull request #9 from RoundFloor/005-meeting-private-rooms
+    
+    Meeting rooms slice 2: private rooms and join requests (frontend)
+
+commit 18b24be95b1a61ad49b9397780b75c5f590215a8
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Fri Dec 4 01:54:57 2026 +0700
+
+    add: meeting auto-match (for you tab, match dialog, waiting queue)
+
+commit 7beba2c117b1b50e909de31ccf6f4edbd9ef7b8e
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Fri Dec 4 01:17:44 2026 +0700
+
+    add: meeting owner controls (policies, shared timer, participants, removal)
+
+commit 0f267e52c8f436095ef9b16c2896d592c05cfa8b
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 20:38:26 2026 +0700
+
+    add: meeting private room join requests
+    
+    Lobby cards show PRIVATE and open the room page. A student who is not the
+    owner sees the join request screens (Figma A1 request, A2 pending, A3
+    accepted or declined, mobile M6), polled every 5 seconds. The owner of a
+    private room gets a Requests panel in the room (Figma A4) with accept,
+    reject, approve all, reject all and a new-request toast. Adds the request
+    hooks, validators and outcome kinds for codes 49006-49012, 49109 and 49110.
+
+commit 3ad08d447c8948b50110b3a0da2f4f460937b7b9
+Merge: 54e98db 8fa217f
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Thu Dec 3 16:11:26 2026 +0700
+
+    Merge pull request #8 from RoundFloor/fix/frontend-build
+    
+    Fix npm run build errors on dev
+
+commit 8fa217f15363506e0e9ec82215945093fd4a028b
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 16:05:37 2026 +0700
+
+    fix: npm run build errors on dev
+    
+    - ForumLayout: drop the unused setNotifyCount (notifications are not
+      built yet; the badge stays wired to a 0 count)
+    - SetPassword: remove the empty, uncalled resetPassword stub
+    - UniversityPage.css: move @keyframes shimmer out of the nested rule to
+      the top level; lightningcss rejected it during minify
+    - router test: give the first lazy-loaded /meeting render 5 s, as a
+      cold import under the full suite sometimes exceeded the 1 s default
+
+commit 54e98dbdf5a8046e2cc214aa0a726a4b8f65a27f
+Merge: 520e823 b6d78c5
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Thu Dec 3 16:00:05 2026 +0700
+
+    Merge pull request #7 from RoundFloor/004-meeting-room-lobby
+    
+    Meeting rooms slice 1: lobby, create, pre-join, in-room and left screens
+
+commit b6d78c58740f39530aca77bdc50243f108851c0d
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 15:39:32 2026 +0700
+
+    fix: meeting screens visual check against Figma (T058)
+    
+    - lobby fills the ForumLayout workspace and scrolls itself; room-name
+      link inherits the 25px heading font instead of the global link style
+    - ForumLayout workspace gets min-width: 0 so pages no longer overflow
+      beside the sidebar on narrow screens
+    - mobile lobby tab row scrolls without a visible scrollbar
+    - in-room: three tile columns, 112px faces, people icon on seats
+    - confirm leave: neutral "Leaving room" eyebrow instead of the Figma
+      variant caption
+    - SC-003: first room card by 356 ms (target 2 s); T058 marked done
+
+commit ceeafd0d78cda606ebcf6969e95f51b16ed43326
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Thu Dec 3 14:11:47 2026 +0700
+
+    feature: raw library render
+
+commit e69f425079f5efef2eedda6fb051d079e1c15b57
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 11:44:51 2026 +0700
+
+    add: meeting polish (docs, exhaustiveness, a11y, co-located tests)
+    
+    - docs/architecture: meeting routes and modules, Dialog/StateCard, icons,
+      meeting API section and 49xxx codes; refreshed the stale route tree
+    - assertNever on every outcome/action switch; SC-002 coverage per status
+    - lobby tabs follow the WAI-ARIA keyboard pattern (arrows, Home/End)
+    - tests: control labelling, dialog focus trap/restore, tab keys, and
+      co-located tests for MeetingHeader, use-join-flow, format-duration,
+      outcome-action-label and presence-line
+    - tasks: T055-T057, T059 done; T058 visual/SC-003 check pending backend
+
+commit 4f6c6698e6f72ced6036b6a177b2721ad5bf50af
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 11:35:34 2026 +0700
+
+    add: in-room shell, confirm leave and left-room summary
+    
+    US5 (T046-T054): /meeting/room/:room/live shows the Figma 04 and M3 shell
+    (header with name, type, LIVE and seats, up to three tiles plus +N others,
+    a session clock from the stored join, and Leave as the only control).
+    Leave asks for confirmation with member or owner wording (C1), then shows
+    /meeting/left with time studied, learners and Rejoin (07). A closed room,
+    on load, on refocus or on leave, shows The room closed (C3).
+
+commit d66a4201ab2a0d0ec2c814cd637c28a4ccf2fc78
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 11:17:29 2026 +0700
+
+    add: pre-join screen (/meeting/room/:room)
+    
+    US4 (T041-T045): Ready to join? panel from Figma 03 and M2 with type,
+    privacy and seat badges, presence line, subject, fixed room rules and
+    tools, Join now with every refusal card and leave-then-join, Back to
+    lobby, and the closed, invalid-link and retryable load states. Room
+    names on lobby cards link here. The join flow moved into one shared
+    useJoinFlow hook used by the lobby and pre-join, and a MeetingHeader is
+    shared by the full-screen meeting routes. The closed card's Create Room
+    returns to the lobby with the dialog open.
+
+commit c7036a8b41133b076191b6ab2531b6beb4c48826
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 11:12:22 2026 +0700
+
+    add: join a room from the lobby (useJoinRoom, refusal cards, leave then join)
+    
+    US3 (T036-T040): Join on a lobby card takes the student into the room.
+    Full, closed, private and invalid-link refusals show their Figma 08 card,
+    a service error offers Retry, and already-in-a-room leaves the other room
+    before joining again, saying so if the retry then fails. A repeat join
+    keeps the stored join time. Action labels now live in one shared file.
+
+commit 3c4a7af20b61a669a1df3536ad6a063bbc67ee34
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 11:08:43 2026 +0700
+
+    add: create room dialog (useCreateRoom, SubjectPicker, leave-then-retry)
+    
+    US2 (T029-T035): Create Room dialog from Figma 02 with live capacity and
+    duration rules, server field errors kept next to their fields, a retryable
+    service error, and already-in-a-room handled by leaving the other room and
+    only then creating again. On success the student lands in the room.
+    useLeaveThenRetry is shared at the meeting area level for join and Rejoin.
+
+commit 612f2d4576c7daf18cd57a2384ea3841c16c8702
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 11:02:17 2026 +0700
+
+    add: meeting lobby (useLobby, RoomCard, LobbyPage, /meeting route, Lobby nav)
+    
+    US1 (T020-T028): Trending, Hall Room and Study Room tabs, load more,
+    empty, loading and retryable error states, full rooms shown as full,
+    mobile one-column layout, and a Lobby entry in the forum navigation.
+    StateCard is now labelled by its title.
+
+commit b9f5652720eb87675bbda9578b57bc4e2f8194c0
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 10:53:08 2026 +0700
+
+    add: meeting foundation (entities, Dialog, StateCard, room and leave hooks)
+    
+    Phase 2 of specs/004-meeting-room-lobby (T004-T019):
+    - entities/meeting: domain types, runtime validators for every meeting
+      response, toMeetingOutcome and describeOutcome (one card text for all
+      pages, error variant for service failures), current-room store
+    - shared/ui Dialog (labelled modal, Escape, focus trap and restore) and
+      StateCard (Figma 08 card with neutral/alert/warning/error variants)
+    - features/meeting room (useRoomDetails, refetch on focus) and leave
+      (useLeaveRoom, invalidates lobby and room, clears the current room)
+    - 103 tests, written and seen failing first
+
+commit cad3ef60690111dd05c8dbea8a22a8e2e7f0d09c
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 10:36:08 2026 +0700
+
+    add: meeting room icons
+    
+    Phase 1 of specs/004-meeting-room-lobby (T001-T003):
+    - people, globe and alert icons exported from the Figma "Meeting icons"
+      frame, with Figma's layout-only attributes removed
+    - existing icons reused for the rest (rooms for Lobby, mic, white_board,
+      attach, timer, lock, arrow-right)
+    - backend prerequisite B1 (is_owner) is committed on the backend branch
+
+commit 048a14804e531f2dd5c067c7820889acde9f3190
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 10:33:26 2026 +0700
+
+    fix: meeting room screens spec follow-ups from re-analyze
+    
+    - M3: service and unknown outcomes use a dedicated 'error' StateCard
+      variant titled "Something went wrong" with only Retry, so they stay
+      distinct from the rule-based states (FR-019)
+    - L4: Rejoin test covers already-in-room with leave then rejoin
+    - L5: quickstart lists the leave-then-retry hook tests
+
+commit f432822fcb213f5d43ea064dba9c0ef0dfb008ae
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 10:24:35 2026 +0700
+
+    fix: meeting room screens spec issues from speckit-analyze
+    
+    - H1: state-card content comes from describeOutcome in entities/meeting,
+      and "Leave other room, then retry" from one area-level hook
+      (pages/meeting/use-leave-then-retry.ts), so no page imports another and
+      nothing is duplicated across lobby, pre-join, in-room and left-room
+    - M1: B1 must be pushed and deployed before or with the frontend
+    - M2: SC-003 timed during the visual check
+    - L1-L3: no shipping between US2 and US5, session-expiry and long-name
+      assertions, SC-001 named in the create test
+
+commit 7fb95636247444aabcfafaacac6099e339d78fbb
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 10:15:47 2026 +0700
+
+    add: meeting room lobby screens tasks
+    
+    59 test-first tasks for specs/004-meeting-room-lobby: backend
+    prerequisite B1 (is_owner), foundation (entities, shared Dialog and
+    StateCard, room and leave hooks), then lobby, create, join, pre-join,
+    in-room and leave, and polish (docs, SC-002 coverage, a11y, visual check).
+
+commit b7986b05c17cd3d8506ed6ae942f2c040c30f7da
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 09:57:16 2026 +0700
+
+    add: meeting room lobby screens plan
+    
+    Spec Kit plan for specs/004-meeting-room-lobby: research (R1-R12),
+    data model, API use contract with backend prerequisite B1 (is_owner on
+    room details), quickstart. Lobby at /meeting under ForumLayout; pre-join,
+    in-room and left-room as full-screen routes; dialog and state-card added
+    to shared/ui. Spec notes the subject picker offers the own university only.
+
+commit 8798cbe02cdd6d1e4facebe3fcba5e5aacb96563
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 09:47:10 2026 +0700
+
+    add: meeting room lobby screens specification
+    
+    Spec Kit specify for slice 1 of meeting rooms (specs/004-meeting-room-lobby):
+    lobby, Create Room, join with Figma states, pre-join, in-room shell and
+    leave with summary, on top of the backend meeting API. Clarified: the
+    in-room screen is a simple shell of Figma 04 with Leave as the only control.
+
+Backend: 
+
+commit 2f0578c4895ecd10186570080d593d63b70cf726
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Thu Dec 24 16:18:29 2026 +0700
+
+    add: Unite file mechanisms
+
+commit 7dc4842da68f4b6fa4587942785602b825031f71
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Mon Dec 21 23:09:20 2026 +0700
+
+    fix: duplicate functions
+
+commit 1b87d0002371f803c9f3b5c83d5dbf121db4d708
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Mon Dec 21 22:05:35 2026 +0700
+
+    add: add api for library page
+
+commit 502a7d013175069b33bd3672259bedffc055ea5f
+Merge: a0ebd4d 5c7427c
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Mon Dec 21 12:15:53 2026 +0700
+
+    Merge branch 'feat-settings-backend' into dev
+
+commit a0ebd4de2b9904a64253277e40d7d4316876e4d1
+Merge: cfce5fb d098b7c
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Mon Dec 21 12:15:16 2026 +0700
+
+    Merge origin/feature/friend
+
+commit cfce5fbc1f773adc5091878124703e5cfdd11973
+Merge: ed3974d f3a4545
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Mon Dec 21 12:13:43 2026 +0700
+
+    Merge remote-tracking branch 'origin/feature/friend' into dev
+
+commit ed3974d86740a75ea4b43ba040936bec35231852
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Mon Dec 21 12:05:20 2026 +0700
+
+    feat: update .gitignore
+
+commit 3c6ea62d15a6e8ac711889d348dbe89013f8df4a
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Mon Dec 21 00:50:05 2026 +0700
+
+    feat: get comment by id
+
+commit cae0ab6f2e37655a3147b49edd5f033ab5c0fbdb
+Merge: 95615ce 51c32c0
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Sun Dec 20 22:20:37 2026 +0700
+
+    Merge remote-tracking branch 'origin/feature/friend' into dev
+
+commit 95615cef3cf120b2f8e44bc2475cb904862f0644
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Sun Dec 20 16:58:42 2026 +0700
+
+    feat: retrieve mine post
+
+commit cb2e1fdc9c8384001e1302f13ba54d64e1e7b551
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Sat Dec 19 22:00:34 2026 +0700
+
+    feat: get hot comment and create comment update
+
+commit d93b196d2c527a4883751fac77ca12f6d5965178
+Author: wanderer2414 <huynguyenlequoc13@gmail.com>
+Date:   Sat Dec 19 17:02:35 2026 +0700
+
+    refactor: split suggestion & forum controller
+
+commit 75cb5c3f45b3c95c7950538dc18d00a6612a24c0
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Fri Dec 18 23:46:36 2026 +0700
+
+    feat: sign by google
+
+commit f3a45459c573c87d5587e63be47fe51ddce1b867
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Wed Dec 16 21:24:54 2026 +0700
+
+    feat: fix backend on loading of chat info
+
+commit 51c32c09867b077aa356f39c77e8beaf3072ab61
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Wed Dec 16 21:24:54 2026 +0700
+
+    feat: fix backend on loading of chat info
+
+commit 5c7427c2f7ced779ef3c3b893669a6ee54caf00c
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 19:35:14 2026 +0700
+
+    feat(account): add GET and PATCH /account/me/settings endpoints
+
+commit d098b7c8c1e77418118e0be0c6325a5efe3c245b
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Wed Dec 16 19:35:14 2026 +0700
+
+    feat(account): add GET and PATCH /account/me/settings endpoints
+
+commit b3dce97927ecd51fbf3a9b1d1d68f8eedb669584
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Wed Dec 16 08:47:37 2026 +0700
+
+    feat: fix muting in friend feature
+
+commit b390e7de5cfa4f770e5687e573e4b7f71fa134c4
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Wed Dec 16 08:47:37 2026 +0700
+
+    feat: fix muting in friend feature
+
+commit 012e4dfe42e5e27e4ff4cf6bb3d98ff8759ebd8c
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 21:32:45 2026 +0700
+
+    feat: fix vietnamese file error, incapability to download file from message, and fixed API address
+
+commit aea64f61090de2b80d073b92ad81b601fdcdc77d
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 21:32:45 2026 +0700
+
+    feat: fix vietnamese file error, incapability to download file from message, and fixed API address
+
+commit ee63d7176df2f52fbf5a2f9763e7346c4ad93a5e
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 21:23:11 2026 +0700
+
+    feat: fix recommendation delay and unchagable major
+
+commit aeee6d18e9e663889a4ed46c6e25e2c31c431e4b
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 21:23:11 2026 +0700
+
+    feat: fix recommendation delay and unchagable major
+
+commit 0182e2f2dfd532ea8f3a3a7c3d7ed1869a632f23
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 18:56:17 2026 +0700
+
+    feat: fix to hide  profile from  access by blocked account
+
+commit b0c11a7b106686169297047dc1c7cc39720acc77
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 18:56:17 2026 +0700
+
+    feat: fix to hide  profile from  access by blocked account
+
+commit 910d8a76a5afc5b09f5479c7d4ada12ea64ea1b5
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 18:08:07 2026 +0700
+
+    feat: add friend feature for backend
+
+commit 80e4408841ef46524cb1f5f83a9560f3029e8f05
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 18:08:07 2026 +0700
+
+    feat: add friend feature for backend
+
+commit e9f10fa79985c13377f3cb2b0ead6b2d03882759
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Mon Dec 14 23:03:06 2026 +0700
+
+    docs: add friend design for backend
+
+commit 07bbf274fd3188af73ac60e580f107a90a82be1e
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Mon Dec 14 23:03:06 2026 +0700
+
+    docs: add friend design for backend
+
+commit 3d7d1b0e1b628365d1544ed8d3cbb3f82bf44545
+Merge: c7499cd e5fcf86
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:03:21 2026 +0700
+
+    Merge pull request #16 from RoundFloor/016-meeting-scheduled-rooms
+    
+    Meeting rooms slice 11: Scheduled rooms (backend)
+
+commit c7499cd1aad4848ce9d5b513e23f8afc403288ff
+Merge: e434b57 94b2ab5
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:02:34 2026 +0700
+
+    Merge pull request #15 from RoundFloor/015-meeting-waves-calls
+    
+    Meeting rooms slice 10: Waves, 1-on-1 chat and calls (backend)
+
+commit e434b57f9c9dccde5bf6fc6bb18c6b95a96bedf1
+Merge: bfe77f9 49a02e8
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:01:33 2026 +0700
+
+    Merge pull request #14 from RoundFloor/014-meeting-hall-tables
+    
+    Meeting rooms slice 9: Hall table map (backend)
+
+commit bfe77f93eb5d7b509f9d87f7928eaa8be3090beb
+Merge: a806c1e 3e451da
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:00:42 2026 +0700
+
+    Merge pull request #13 from RoundFloor/013-meeting-chat-hand-raise
+    
+    Meeting rooms slice 8: Chat and hand raise (backend)
+
+commit a806c1ef0af022b9722bbe5e3f349ad265c961e8
+Merge: 98d5ac3 090afff
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:59:24 2026 +0700
+
+    Merge pull request #12 from RoundFloor/012-meeting-voice-video
+    
+    Meeting rooms slice 7: Voice, camera and screen share (backend)
+
+commit 98d5ac3aee0ee465c546a0836a6f63410c11e690
+Merge: efbdfeb 674a6b5
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:58:53 2026 +0700
+
+    Merge pull request #11 from RoundFloor/011-meeting-whiteboard
+    
+    Meeting rooms slice 6: Whiteboard and export (backend)
+
+commit efbdfeb1f9ea1b82d813b094deddd806a011385c
+Merge: 1d07b74 dabcdc7
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:58:06 2026 +0700
+
+    Merge pull request #10 from RoundFloor/010-meeting-shared-notes
+    
+    Meeting rooms slice 5: Shared notes (backend)
+
+commit e5fcf86c085d65b954ca19cd4ed0fa0ac47e5c85
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 21:21:46 2026 +0700
+
+    add: meeting scheduled rooms API and sweep (slice 11)
+
+commit 94b2ab56a4dcf96b4670481d1dc7222235308a51
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 20:35:46 2026 +0700
+
+    add: meeting waves, 1-on-1 chat and calls over the room socket (slice 10)
+
+commit 49a02e861bcd9bbdf9804731cf629aba4689ce18
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 13:24:31 2026 +0700
+
+    add: hall map, seats over the room socket, table chat and table media (slice 9)
+
+commit 3e451da2d3667526ff7b0e4b54f86edb927adc45
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 00:39:25 2026 +0700
+
+    add: meeting room gateway for chat and hand raise (slice 8)
+
+commit 090afff3ffb1baf582f03487550a90ae0b6d876b
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 22:45:27 2026 +0700
+
+    fix: read LiveKit settings with the right argument order
+
+commit a5bdc781fd6241bcbf2da4f10bf5cc5e59188e47
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 22:16:11 2026 +0700
+
+    add: meeting voice, camera and screen share through LiveKit (slice 7)
+    
+    - POST rooms/:room/media signs a LiveKit join token for the caller's room
+      when they are in it and it has Voice (49022 otherwise).
+    - Participants carry a media_id shared by every viewer.
+    - Voice turned off, removal and leaving disconnect people from the media;
+      LiveKit being down never fails the REST call.
+
+commit 674a6b58f69e7a133fb792b07f730eff6ab632f7
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 09:14:49 2026 +0700
+
+    add: meeting whiteboard gateway on a shared document core (slice 6)
+
+commit d06aa8cdbde51d21af727ed42adef7a2a73093e6
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 09:03:18 2026 +0700
+
+    add: meeting whiteboard specs (slice 6)
+
+commit dabcdc72e754642c34922bd094ed5797f9e8a0cf
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 02:01:25 2026 +0700
+
+    fix: let the notes gateway answer through the global interceptor
+    
+    HttpCodeInterceptor called response.status() on WebSocket contexts, so every
+    notes acknowledgement failed in the running app. Non-HTTP contexts now pass
+    through; the gateway tests register the interceptor as main.ts does.
+
+commit 6c8fefa74d914b9ede00a84807c872b005b88ced
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 01:37:25 2026 +0700
+
+    add: meeting shared notes gateway (Socket.IO, catch-up, live updates, presence, compaction)
+
+commit 1d07b74bba8573013c45a67bff19bb4789e493e9
+Merge: 65a8d63 205fc85
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:57:21 2026 +0700
+
+    Merge pull request #9 from RoundFloor/009-meeting-auto-match
+    
+    Meeting rooms slice 4: Auto-Match routes (backend)
+
+commit 65a8d63bd30d04a29e85d2dedafbd279068f3542
+Merge: 67ba496 7b5c56e
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:56:28 2026 +0700
+
+    Merge pull request #8 from RoundFloor/008-meeting-owner-controls
+    
+    Meeting rooms slice 3: owner controls routes (backend)
+
+commit 67ba4964f1b2e70809292e15a791f6e997932b26
+Merge: aeadd14 f652572
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:53:58 2026 +0700
+
+    Merge pull request #7 from RoundFloor/007-meeting-private-rooms
+    
+    Meeting rooms slice 2: private room join requests API (backend)
+
+commit 205fc85d12f211bd7b55518ee08198615d5b0977
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Fri Dec 4 01:43:08 2026 +0700
+
+    add: meeting auto-match routes (for you, match search, waiting queue)
+
+commit 7b5c56e3c6384e47d3337c585301aa9f1e7f0406
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Fri Dec 4 01:07:05 2026 +0700
+
+    add: meeting owner controls routes (state, policies, timer, participants, removal)
+    
+    Slice 3 backend (specs/008-meeting-owner-controls):
+    - GET rooms/:room/state, PATCH rooms/:room/policies, POST rooms/:room/timer,
+      GET rooms/:room/participants, POST rooms/:room/participants/:account/remove
+    - codes 49013-49017 (SQLSTATE 48013-48017) and 49111-49114
+    - join answers 403 [49017] for a removed student
+    - docs/API.md and specs
+
+commit f652572479c06f31542370aa3d4c3c9e9e2d1eb8
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 17:02:41 2026 +0700
+
+    add: meeting private room join requests API
+    
+    Eight routes under /api/v1/meeting/rooms/:room/requests: send, owner list,
+    accept, decline, accept-all, decline-all, mine and cancel. Lobby cards gain
+    privacy and include private rooms. New codes 49006-49012, 49109 and 49110,
+    the meeting-request reference type, and docs/API.md coverage.
+
+commit aeadd14a1b47ee0c6bcea7858ba6b33b303e33e9
+Merge: 05c61d2 bf86ccd
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Thu Dec 3 15:58:17 2026 +0700
+
+    Merge pull request #6 from RoundFloor/006-meeting-room-lobby
+    
+    Meeting rooms slice 1: lobby API (create, list, details, join, leave)
+
+commit bf86ccdeb31d497bd5793fc139ac16f48e8a0a6d
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 10:35:12 2026 +0700
+
+    feat: is_owner on meeting room details
+    
+    Frontend prerequisite B1 (studitopia-frontend specs/004-meeting-room-lobby):
+    GET /api/v1/meeting/rooms/:room and POST /api/v1/meeting/rooms now return
+    is_owner, true when the caller owns the room, so the confirm-leave dialog
+    can show the owner wording. Documented in docs/API.md, the feature
+    contract and data model; service and controller tests added.
+
+commit 114c385c7e26bd0200d54d75627bba3aae6c60e0
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 01:11:35 2026 +0700
+
+    docs: meeting room API reference and transaction checks
+    
+    Phase 8 (polish) of specs/006-meeting-room-lobby (T050-T053):
+    - docs/API.md: endpoint index rows, "Meeting rooms" section (references,
+      49004 body, Leave other room as two requests, per-route tables), and
+      45006 plus the 49xxx codes in the error reference
+    - tests that lobby, details, join and leave make one database call each,
+      create makes two sequential calls, and no method sends BEGIN
+    - all 53 tasks checked off
+
+commit 1f3a26c9656a439a6f89f3497fd42dd5c792cd0d
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 01:08:20 2026 +0700
+
+    feat: POST /api/v1/meeting/rooms/:room/leave
+    
+    Phase 7 (US5) of specs/006-meeting-room-lobby (T043-T049):
+    - MeetingService.leaveRoom: one database call, left-room summary with
+      room and owner references and is_owner
+    - PostgresService.leaveMeetingRoom
+    - tests for the summary, 49005, bad reference, 401, and "Leave other
+      room" as two separate requests (FR-018), including the target filling
+      up in between
+
+commit 38fcaed547a88cfd1ae3998d26fa40fd60552453
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 01:04:11 2026 +0700
+
+    feat: GET /api/v1/meeting/rooms/:room details
+    
+    Phase 6 (US4) of specs/006-meeting-room-lobby (T038-T042):
+    - MeetingService.getRoom: room reference checked, one database read,
+      same details mapping as create
+    - route declared after GET rooms; tests for details, 404 [49002],
+      bad reference 409 and 401
+
+commit 1d02a40e9acc34f5c566a63d29d1c8561c613501
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 00:58:08 2026 +0700
+
+    feat: POST /api/v1/meeting/rooms/:room/join
+    
+    Phase 5 (US3) of specs/006-meeting-room-lobby (T031-T037):
+    - MeetingService.joinRoom: room reference checked for session and kind
+      before one database call; result without the internal participation id
+    - PostgresService.joinMeetingRoom keeping DETAIL for 48004
+    - tests for join, repeat join, full/unavailable/private, already in a
+      room with the other room's reference, bad references, 401, stray body
+
+commit 48053bd394f492f0c32a3c2e6b0243ba07884be7
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 00:48:40 2026 +0700
+
+    feat: GET /api/v1/meeting/rooms lobby
+    
+    Phase 4 (US2) of specs/006-meeting-room-lobby (T023-T030):
+    - LobbyQueryDto (type, subject, page, size; 49108 on any bad value)
+    - MeetingService.getLobby: optional subject in tag or forum format, one
+      database call, room cards with session-bound references
+    - PostgresService.getMeetingRooms with total from TOTAL_COUNT
+    - tests for tabs, subject filter, paging, empty page, invalid queries,
+      401, 503, and a 20-room page mapped in under 200 ms
+
+commit 32aa067873afb2d796e40b61f3d91a5f8481ab2c
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 00:32:50 2026 +0700
+
+    feat: POST /api/v1/meeting/rooms
+    
+    Phase 3 (US1) of specs/006-meeting-room-lobby (T014-T022):
+    - CreateMeetingRoomDto with per-field 49101-49107 codes and the
+      IsRoomCapacity validator (capacity per room type)
+    - MeetingService.createRoom: subject in tag or forum format, create then
+      read back as two separate database calls, M1 read-back failure handling
+    - PostgresService.createMeetingRoom
+    - controller e2e spec through guard, ValidationPipe and interceptor
+    - exceptionFactory: non-numeric validation messages (e.g. the whitelist's
+      "property x should not exist") now return 40001 instead of null, and
+      duplicate codes are removed; affects every endpoint
+
+commit b2a04366d6b0dd2ad46448b9f8874068ce40ef73
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 00:24:21 2026 +0700
+
+    feat: meeting package foundation
+    
+    Phases 1-2 of specs/006-meeting-room-lobby (T001-T013):
+    - 49xxx response codes, 'meeting-room' IdType, SQLSTATEs 48001-48005
+    - meeting.config.ts limits and request test cases mirroring the database
+    - PostgresService.selectDetailed keeps SQLSTATE DETAIL and maps
+      connection failures to DATABASE_UNAVAILABLE; getMeetingRoomById
+    - MeetingService: session-bound references, subject refs in tag or forum
+      chain format, error-to-HTTP mapping, details mapping
+    - MeetingModule wired into AppModule with an empty controller
+    - spec: note that an area filter matches only rooms tagged with the area
+
+commit 4d3baef61536181d8c6840a75615e13feb1362d1
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 23:58:57 2026 +0700
+
+    fix: meeting room API spec issues from speckit-analyze
+    
+    - accept forum-chain subject references (last id area or subject) as
+      well as tag-format ones, so Create Room and the lobby filter work with
+      the subjects the app gets from /forum (H1)
+    - document create read-back failure and its 49004 recovery (M1)
+    - settle join/leave stray-body behaviour (M2), add a 503 route check
+      (L2), list is_owner in FR-015 (L4), note the /tag/relevant argument
+      swap as a follow-up (L1)
+
+commit b123d80176875cb55d21cf3b87632ccc9f21b256
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 23:41:00 2026 +0700
+
+    add: meeting room lobby API spec, plan and tasks
+    
+    Spec Kit artifacts for specs/006-meeting-room-lobby, built on the
+    database feature 004-meeting-room-lobby:
+    - spec: 5 user stories (create, lobby, join, details, leave), 19
+      requirements, 6 success criteria
+    - plan and research: new meeting package, 49xxx response codes (48xxx is
+      taken), DETAIL-preserving database path for "already in a room",
+      session-bound references, one database operation per unit of work
+    - data model, API contract and quickstart
+    - 53 test-first tasks
+
+Database:
+
+commit eb9f4143b99f1afe59c02e48a68e88bd436e4713
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Thu Dec 24 19:22:31 2026 +0700
+
+    add: fuzzy search for library
+
+commit 8a53cfe1dca62c976c500dbcc2076e9f7d91ad57
+Merge: b0d6b17 29a530e
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Thu Dec 24 16:41:01 2026 +0700
+
+    Merge origin/dev
+
+commit b0d6b1761afe966addfc8682a134a3f819826992
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Thu Dec 24 16:39:10 2026 +0700
+
+    fix: session_id missing
+
+commit 29a530ea4936b8be779e30383620727a2feea37f
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Thu Dec 24 16:15:15 2026 +0700
+
+    add: Unite the upload, get file mechanisms
+
+commit 18d578d20bc2311b9757214ab393dc25ed46496c
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Thu Dec 24 12:56:41 2026 +0700
+
+    refactor: remove session check
+
+commit 45880b9b6bf0968d5bdb22cde6d2c39bf72f2494
+Author: Nguyen Thanh An <ntan2419@apcs.fitus.edu.vn>
+Date:   Mon Dec 21 22:08:25 2026 +0700
+
+    add: library schema
+
+commit a16aaa4963cb4b1074526a3e06e8ec23657d06cd
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Mon Dec 21 19:52:31 2026 +0700
+
+    refactor: distribute all api
+
+commit 789cff39686475b6074eab11b5501aae7ac3bd73
+Merge: 4039f34 18c4f1c
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Mon Dec 21 11:14:30 2026 +0700
+
+    Merge origin /feature/friend
+
+commit 4039f346897565b0c94ce7a5e56d54d3a295ddbb
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Mon Dec 21 00:50:36 2026 +0700
+
+    feat: hot logic update
+
+commit cdefa655832ae5bb3a5e0c7b1bf62a9c7db70b30
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sun Dec 20 18:32:27 2026 +0700
+
+    feat: update logic of seen / retrieve post
+
+commit a923693839cf3182cc8ecf6c8b5ba98caee10766
+Merge: 665c06c ce569d2
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sun Dec 20 17:02:00 2026 +0700
+
+    Merge remote-tracking branch 'origin/dev' into dev
+
+commit 665c06ce56e5c274b6e2fcff715e1dab8de8063f
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sun Dec 20 16:59:11 2026 +0700
+
+    feat: get my post, unvote and update hot-post logic
+
+commit 5c74a7a6dfaf19827202611814e8189bff1c28ae
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Sat Dec 19 21:14:17 2026 +0700
+
+    feat: suggestion post and some interaction on post
+
+commit aa47a37a45deb786cbb516e6ff9ee55eb78a9f21
+Author: Tuan <tuan06nbk@gmail.com>
+Date:   Fri Dec 18 23:41:31 2026 +0700
+
+    feat: sign by google and other
+
+commit 18c4f1c5ba25db4063e4dc5b52241363f250edb2
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Wed Dec 16 21:16:21 2026 +0700
+
+    feat: fix the loading of conversation info
+
+commit b50b5d61375ea91854351e5b91ee5f82745ddae1
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Wed Dec 16 08:30:37 2026 +0700
+
+    feat: fix the mute behaviour for friend feature
+
+commit b220152a5fc796e0d908c2511c740b5de7eecf36
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Tue Dec 15 18:22:16 2026 +0700
+
+    feat: fix to hide profile from blocked account
+
+commit 8a751d1e5457ef5d9fc54503954da2a598fa6313
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Mon Dec 14 21:23:50 2026 +0700
+
+    fix: fix databse to allow group search and recommendation. Increase the retrieval speed
+
+commit e3340dbbcb49de3f55404330ad23b03e2d16fb60
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Mon Dec 14 12:07:03 2026 +0700
+
+    docs: fix design for friend and group search and recommendation
+
+commit a62cd0b99fbc89914a790da1a7d77a475f4550f1
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Sun Dec 13 22:35:12 2026 +0700
+
+    feat: fix database
+
+commit ce569d228dc6f3bec0e441e9af8a2ccbc7324060
+Merge: b32a133 c8c0862
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:03:06 2026 +0700
+
+    Merge pull request #14 from RoundFloor/013-meeting-scheduled-rooms
+    
+    Meeting rooms slice 11: Scheduled rooms (database)
+
+commit b32a133fb2458ca5ba42aae29aea73b6dc13a5df
+Merge: 21f9f56 f5fec07
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:02:21 2026 +0700
+
+    Merge pull request #13 from RoundFloor/012-meeting-waves-calls
+    
+    Meeting rooms slice 10: Waves, 1-on-1 chat and calls (database)
+
+commit 21f9f56f475b32473982dce731f680a409bfcd8f
+Merge: 002eb1f c0316b5
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:01:20 2026 +0700
+
+    Merge pull request #12 from RoundFloor/011-meeting-hall-tables
+    
+    Meeting rooms slice 9: Hall table map (database)
+
+commit 002eb1f31d27939e9910d2ed78a9b28ef8e83d6c
+Merge: dcadc74 ccc4b6f
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 23:00:04 2026 +0700
+
+    Merge pull request #11 from RoundFloor/010-meeting-chat-hand-raise
+    
+    Meeting rooms slice 8: Chat and hand raise (database)
+
+commit dcadc74e83690cb4836b07d8764765d22c974684
+Merge: 8c09b4b 2cb556e
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:58:42 2026 +0700
+
+    Merge pull request #10 from RoundFloor/009-meeting-whiteboard
+    
+    Meeting rooms slice 6: Whiteboard and export (database)
+
+commit 8c09b4b3cb1f5a3f09866ab02fd9c43146e243ff
+Merge: 750c3fb 0fdf507
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sun Dec 6 22:57:47 2026 +0700
+
+    Merge pull request #9 from RoundFloor/008-meeting-shared-notes
+    
+    Meeting rooms slice 5: Shared notes (database)
+
+commit c8c086253218d8547d1c7ac75e89f02ee685a8c7
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 21:50:07 2026 +0700
+
+    fix: remind a learner who asks after the starts-soon notices went out
+
+commit 995ea1e072d8c5895ffa66e735f5d2fc240d8503
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 21:16:48 2026 +0700
+
+    add: meeting scheduled rooms, interest and notices (slice 11)
+
+commit f5fec07e8a0cf8f7db93aed9567c6041920f3848
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 20:30:29 2026 +0700
+
+    add: meeting waves, wave answers and 1-on-1 chat (slice 10)
+
+commit c0316b5c3454bd4872b8f1ee73c801c2593442ef
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 13:16:39 2026 +0700
+
+    add: meeting hall tables with seats and per-table chat (slice 9)
+
+commit ccc4b6ff43b7834f9acf5be6322a79e6dfb6185e
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sun Dec 6 00:39:25 2026 +0700
+
+    add: meeting chat messages and hand raise (slice 8)
+
+commit cb024564995611e73d67f5b9d4ddbf5f6d6a563a
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Sat Dec 5 11:25:36 2026 +0700
+
+    docs: record conflict resolving and design decisions and document the usage guide for backend implementation
+
+commit 8b34260b41a31f16ad6489e3bf39e65492f9bd64
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Sat Dec 5 11:16:48 2026 +0700
+
+    feat: implement the database for friend
+
+commit 756e434185665a34525ce38e4d5dc6dd7a8b945f
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Sat Dec 5 10:47:15 2026 +0700
+
+    docs: add all speckit plan, task, ressolve all conflicts before implementation
+
+commit 80a10c04381b1e40dcc0316f1fecf61a1876b29a
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Sat Dec 5 09:28:59 2026 +0700
+
+    doc: fix the database design for friend feature
+
+commit 2cb556ee97c1c3353569e6e67e4fec9f19695af4
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 09:08:23 2026 +0700
+
+    add: whiteboard storage as a second meeting document (slice 6)
+
+commit ad2aa84ebf6243b610b8e17e3b0c17cc022a77ed
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 09:03:17 2026 +0700
+
+    add: meeting whiteboard specs (slice 6)
+
+commit bd41343cde03ed8d98cb6641a11bc77ef31dea17
+Author: bao2434 <ncbao2434@apcs.fitus.edu.vn>
+Date:   Sat Dec 5 06:56:43 2026 +0700
+
+    doc: add database design for friend
+
+commit 0fdf507a693fb705beadcfaec8fa826ad02418ed
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 01:30:43 2026 +0700
+
+    add: meeting shared notes (update log, snapshot, append, catch-up, compaction)
+
+commit 750c3fbb3d8a93683e093565f04151551b70b588
+Merge: fe8a2d4 f081020
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Sat Dec 5 00:49:13 2026 +0700
+
+    Merge pull request #8 from RoundFloor/fix/meeting-live-test
+    
+    Meeting: leave university and faculty tags out of interests
+
+commit f0810207fada874c483b32ad1acef1ee0c83bb86
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Sat Dec 5 00:46:36 2026 +0700
+
+    fix: leave university and faculty tags out of meeting interests
+
+commit fe8a2d433110fdd7631ad9e71c972316ae9e94ae
+Merge: 9e1e572 0cfa746
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:57:05 2026 +0700
+
+    Merge pull request #7 from RoundFloor/007-meeting-auto-match
+    
+    Meeting rooms slice 4: Auto-Match (database)
+
+commit 9e1e5725d7c50cdfc812266a11b2c1f7da162276
+Merge: b8b667a 28174ef
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:54:49 2026 +0700
+
+    Merge pull request #6 from RoundFloor/006-meeting-owner-controls
+    
+    Meeting rooms slice 3: owner controls (database)
+
+commit b8b667aef30894e22b90f2b820b2ab9a36d1072d
+Merge: ddc5790 7da4789
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Fri Dec 4 21:53:42 2026 +0700
+
+    Merge pull request #5 from RoundFloor/005-meeting-private-rooms
+    
+    Meeting rooms slice 2: private rooms and join requests (database)
+
+commit 0cfa746e1124404c3f1581d7e36756bfc06c006d
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Fri Dec 4 01:37:47 2026 +0700
+
+    add: meeting auto-match (interests, recommendations, match search, waiting queue)
+
+commit 28174ef472f885dbb98a069c818dbcf80ccdabe7
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Fri Dec 4 01:00:30 2026 +0700
+
+    add: meeting owner controls (policies, timer, removal, room state)
+    
+    Slice 3 database layer (specs/006-meeting-owner-controls):
+    - MEETING_REMOVAL and MEETING_TIMER tables
+    - UPDATE_MEETING_ROOM_POLICIES, CONTROL_MEETING_TIMER, GET_MEETING_PARTICIPANTS,
+      REMOVE_MEETING_PARTICIPANT, GET_MEETING_ROOM_STATE
+    - JOIN_MEETING_ROOM refuses removed students (48017)
+    - SQLSTATEs 48013-48017, API.md, specs and concurrency spec
+
+commit 7da4789c186a374a813a87e5c71779aa396f11f6
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 16:47:06 2026 +0700
+
+    add: meeting private room join requests
+
+commit f4c68529ed324b7597c4794bd784a70b826b3169
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 16:32:00 2026 +0700
+
+    add: meeting join request table and expiry trigger
+
+commit ce089bd42e5ed9fc2602392b21de80d96dff9b1e
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 16:27:27 2026 +0700
+
+    add: meeting private rooms plan and tasks
+
+commit 19a7c54c2e8376f8e937b8171ebc569077ce5ce6
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Thu Dec 3 16:20:58 2026 +0700
+
+    add: meeting private rooms specification
+
+commit ddc57903e8ec0ec149134a099dc914489e06b220
+Merge: 951a7b1 80589d8
+Author: KanbeMatt <tnkbinh2414@apcs.fitus.edu.vn>
+Date:   Thu Dec 3 15:57:51 2026 +0700
+
+    Merge pull request #4 from RoundFloor/004-meeting-room-lobby
+    
+    Meeting rooms slice 1: lobby schema and functions
+
+commit 80589d873ac5bc48000a8fe9df08155d2e0aae44
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 23:18:18 2026 +0700
+
+    add: meeting room API docs and NULL account/tag check
+    
+    Phase 8 (polish) of specs/004-meeting-room-lobby (T030-T034):
+    - API.md: Meeting room section for all six functions, error codes
+      48001-48005, conventions (lazy closing, one call per transaction,
+      failed calls roll back their closes) and typical-flow examples
+    - reverse scripts, empty-schema rebuild and quickstart verified; all 34
+      tasks checked off
+    
+    CREATE_MEETING_ROOM now raises 22023 for a NULL account or tag instead of
+    the generic 23502, with test cases, and the contract, data model and
+    API.md updated to match.
+
+commit 42af8d94ce4dbc78ca21f51cac431b411b0ff1d0
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 23:11:28 2026 +0700
+
+    add: LEAVE_MEETING_ROOM with ownership transfer
+    
+    Phase 7 (US5) of specs/004-meeting-room-lobby (T026-T029):
+    - LEAVE_MEETING_ROOM locks its room, closes it if expired, ends the
+      caller's participation and returns the session summary (time in room,
+      participants including the leaver, owner afterwards); 48005 when the
+      caller has no open participation
+    - owner leaving hands ownership to the earliest (JOINED_TIME, ID)
+      participant; an owner leaving alone keeps it
+    - leave spec, and room-closing spec for scenarios 5-7 through the public
+      functions plus the sweep-skipped room case (E1) for join and leave
+    - leaveRoom and lobbyIds test helpers
+
+commit 6027502bb54898f14fad58f9544c5eb686f63619
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 23:05:53 2026 +0700
+
+    add: GET_MEETING_ROOM_BY_ID pre-join details
+    
+    Phase 6 (US4) of specs/004-meeting-room-lobby (T023-T025):
+    - GET_MEETING_ROOM_BY_ID returns name, type, privacy, subject, tools,
+      owner, capacity, occupancy, times and a 3-person preview for an open
+      room, public or private; 48002 for closed, expired or missing rooms
+    - runs the global sweep first and applies the deadline test itself;
+      names come from GET_ACCOUNT_BY_ID and GET_TAG_BY_ID
+    - details spec covering all scenarios
+
+commit 9064484aee95f5ac7d7f2655ba05e321740a961e
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 23:03:13 2026 +0700
+
+    add: JOIN_MEETING_ROOM with ordered room locking
+    
+    Phase 5 (US3) of specs/004-meeting-room-lobby (T019-T022):
+    - JOIN_MEETING_ROOM locks the target and current room in one ascending-ID
+      statement, closes them if expired, then checks 48002, same-room no-op,
+      48004, 48003, 48001 in contract order before inserting
+    - join spec for all scenarios and check order; concurrency spec for the
+      50-way last seat, one student joining two rooms, and room swaps (H2)
+    - joinRoom and outcome test helpers
+    - document that a failed call rolls back its own targeted closes, so an
+      expired room is closed by the next successful call (contract, research
+      R3, tasks T020/T027)
+
+commit 4e0bdc08f2c8e65653d7972c04cb7e1a33f9ce25
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:56:41 2026 +0700
+
+    add: GET_MEETING_ROOMS lobby listing
+    
+    Phase 4 (US2) of specs/004-meeting-room-lobby (T016-T018):
+    - GET_MEETING_ROOMS lists open public rooms with type and subject
+      filters, Trending order, pages of 20 and TOTAL_COUNT
+    - participant preview (up to 3, join order) via GET_ACCOUNT_BY_ID and
+      subject name via GET_TAG_BY_ID, no direct ACCOUNT/TAG reads
+    - runs the global sweep first and also applies the deadline filter
+    - lobby spec covering all scenarios, ordering ties, preview, invalid
+      input, and the 1,000-room timing check (SC-006)
+
+commit d5be63cec8d059914ee1d39d6d916be42e14fe05
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:52:13 2026 +0700
+
+    add: CREATE_MEETING_ROOM function
+    
+    Phase 3 (US1) of specs/004-meeting-room-lobby (T013-T015):
+    - CREATE_MEETING_ROOM validates settings (22023 naming the field),
+      rejects creators already in an open room (48004 with the room id),
+      and inserts the room with the creator as owner and first participant
+    - an expired current room is closed with a targeted close, never the
+      global sweep, per the locking rules
+    - create-meeting-room spec covering all scenarios and input cases
+
+commit dd4a31cc2ec20fec2d30ce01442b11bcc0f0d901
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:48:12 2026 +0700
+
+    add: meeting room tables, occupancy trigger and expiry sweep
+    
+    Phase 1-2 of specs/004-meeting-room-lobby (T001-T012):
+    - MEETING_ROOM and MEETING_PARTICIPATION tables with constraints, indexes
+      and reverse scripts
+    - occupancy trigger keeping NUM_PARTICIPANT and EMPTY_SINCE in sync
+    - CLOSE_EXPIRED_MEETING_ROOMS with global (SKIP LOCKED) and targeted modes
+    - table, trigger and sweep specs plus shared meeting test helpers
+    - resetDatabase clears meeting rows before accounts
+
+commit 9aca5a3ceb5ff68a9679e6430708f43a3fe61e77
+Merge: 3cd082c 951a7b1
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:44:41 2026 +0700
+
+    Merge remote-tracking branch 'origin/dev' into 004-meeting-room-lobby
+
+commit 951a7b1b4bf752e1d29bc9fa7748fc300066b4bb
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:42:35 2026 +0700
+
+    fix: keep executed state when recompiling the SQL graph
+    
+    `npm run compile` rebuilt build/tree.md from scratch, including the trace of
+    executed nodes, so after adding a SQL file `npm run all` re-ran init.sql and
+    stopped. Compile now carries over the executed state from the existing
+    tree.md, matching nodes by key: new nodes start pending, removed nodes are
+    dropped, and pending nodes only wait for pending parents, so `npm run all`
+    runs just the new nodes in dependency order. `--fresh` keeps the old reset.
+
+commit 97a2332acb2d1e83ff80fd61f2a1041231e299a0
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:41:05 2026 +0700
+
+    fix: treat reverse index 0 as a reverse node in the SQL runner
+    
+    `node.reverse` holds an index, so a reverse script whose forward node sits
+    at index 0 was treated as a forward node, and `npm run all` would run it
+    (for `_init`, dropping the schema). Compare against undefined instead.
+
+commit 3cd082c91bdbd05d0452c1b969a27660ddfd161f
+Merge: 4c9a420 2cfaf1a
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:22:38 2026 +0700
+
+    Merge remote-tracking branch 'origin/dev' into 004-meeting-room-lobby
+
+commit 2cfaf1a2c7b73de5833634bd5f21326f4e06a810
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:00:21 2026 +0700
+
+    add: npm run seed to load dummy-input seed data
+    
+    Runs the dummy-input/ graph in dependency order without writing
+    build/tree.md, and documents it (with the truncation warning) between
+    npm run all and npm test in the README.
+
+commit 5acf1a1b2142d33217bd763e44cc452106ca42b9
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 22:00:21 2026 +0700
+
+    fix: npm run all completes on first run and accepts piped answers
+    
+    Read every prompt, including the hidden password, through one readline
+    interface that queues lines, instead of a raw-mode stdin listener that
+    paused stdin and left the next question without input. Backspace is
+    handled for both "\b" (Windows) and "\x7f". Add --yes to run_all and
+    restore to reuse build/env.json without prompts, and stop when the user
+    cancels instead of continuing without a connection.
+
+commit 4c9a420ad97d8aae4c8bc11eb73cd9fd12eff280
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 21:17:06 2026 +0700
+
+    Clarify meeting-room locking rules
+
+commit e0d1ec2593f2673a9eee2766bbfc8d22bb1341ff
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 21:02:07 2026 +0700
+
+    Clarify meeting room concurrency contracts
+
+commit 8569bb5f14d31d4dd8e5c1500af65641da41de42
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 20:57:15 2026 +0700
+
+    Add meeting room lobby task plan
+
+commit 8995d8a79505fa29f77e4e5ed4ec9c5b76b6a191
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 20:41:28 2026 +0700
+
+    Add meeting room lobby implementation specs
+
+commit 95ce43d13bc1deeebb7f6afed025fd63ce3274c2
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 20:29:12 2026 +0700
+
+    Clarify meeting room lobby specs
+
+commit b1ec70199d7ae0b50c0677acd8a5bb50cad40084
+Author: KanbeMatt <khanhbinh08062006@gmail.com>
+Date:   Wed Dec 2 20:16:53 2026 +0700
+
+    Add meeting room lobby specification
